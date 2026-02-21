@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShed</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <nav class=" flex items-center justify-between p-4 ">
+       <div>
+           <h1 class="text-3xl">TechShed</h1>
+       </div>
+       <div class="flex gap-5">
+         <div>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="flex gap-2">
+            <i class="fa-solid fa-circle-user p-1"></i>
+            <p>Login</p>
+        </div>
+        <div class="flex p-1 gap-1">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <p class="bg-stone-300 rounded-full px-2">1</p>
+        </div>
+
+       </div>
+
+    </nav>
+        <div class="z-0 md:z-50 fixed bottom-8 right-8 rounded-full bg-red-500 p-4 px-5 text-white cursor-pointer text-2xl hover:ease-in-out hover:scale-110 transition duration-300">
+            <i class="fa-regular fa-message"></i>
+        </div>
+    <div class="flex gap-5 bg-stone-300 p-4 font-thin text-xs ">
+        <p class="hover:text-purple-500 cursor-pointer">Shop All</p>
+        <p class="hover:text-purple-500 cursor-pointer">Computers</p>
+        <p class="hover:text-purple-500 cursor-pointer">Tablets</p>
+        <p class="hover:text-purple-500 cursor-pointer">Drones & Cameras</p>
+        <p class="hover:text-purple-500 cursor-pointer">Audio</p>
+        <p class="hover:text-purple-500 cursor-pointer">Mobile</p>
+        <p class="hover:text-purple-500 cursor-pointer">T.V & Home Cinema</p>
+        <p class="hover:text-purple-500 cursor-pointer">Wearable Tech</p>
+        <p class="hover:text-purple-500 cursor-pointer">Sales</p>
+    </div>
+    <div class="fixed bottom-8 right-8 rounded-full bg-red-500 p-4 px-5 text-white cursor-pointer text-2xl hover:ease-in-out hover:scale-110 transition duration-300">
+            <i class="fa-regular fa-message"></i>
+    </div>
+    <div class=" relative w-full ">
+        <img class="w-full h-[600px] object-cover" src="https://static.wixstatic.com/media/c837a6_f58829a26e594ca3aa72383e19cf39b9~mv2.png/v1/fill/w_1873,h_1080,al_r,q_95,enc_avif,quality_auto/c837a6_f58829a26e594ca3aa72383e19cf39b9~mv2.png">
+        
+        <div class="absolute top-[100px] left-[100px] ">
+          <h3 class="bg-red-500 w-24 px-1 ">Best Prices</h3>
+          <h1 class="text-6xl w-2/5 font-semibold leading-[1.3]">Incredible Prices on All Your Favorite Items</h1>
+          <h3 class="text-lg">Get more for less on selected brands</h3>
+          <button class="bg-purple-600 text-white px-6 py-2 rounded-full mt-4 hover:bg-white hover:text-purple-600 transition duration-300 hover:scale-105 border-2 border-purple-600">Shop Now</button>
+        </div>
+    </div>
+    <div class="flex py-10 items-center justify-center gap-[60px] bg-stone-300">
+        <div class="relative">
+            <img class="h-[470px] w-[650px] object-cover" src="https://static.wixstatic.com/media/c22c23_e140bfa8cd6f4cb2ac5ee6e204f64073~mv2.jpg/v1/fill/w_940,h_936,al_t,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c22c23_e140bfa8cd6f4cb2ac5ee6e204f64073~mv2.jpg">
+            <div class="absolute top-[80px] left-[80px] flex flex-col gap-3">
+                <h3 class="text-white   px-1 text-xl">Holiday Deals</h3>
+                <h1 class="text-white text-6xl w-[250px] leading-[1.2]"> Up to 30% off</h1>
+                <h3 class="text-white text-xl">Selected Smartphone Brands</h3>
+                <button class="bg-white rounded-full px-4 py-2 mt-2 w-[150px] hover:bg-transparent hover:text-white transition duration-300 hover:scale-105 hover:border">Shop</button>
+        </div>
+    </div>
+        <div class="relative">
+            <img class="object-cover h-[470px] w-[650px] "  src="https://static.wixstatic.com/media/c837a6_d84a631864a442a496670bc2d787c6a0~mv2.jpg/v1/fill/w_940,h_936,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c837a6_d84a631864a442a496670bc2d787c6a0~mv2.jpg" >
+            <div class="absolute top-[80px] left-[80px] flex flex-col gap-3">
+                <h3 class="text-white   px-1 text-xl">Just In</h3>
+                <h1 class="text-white text-5xl w-[250px] leading-[1.1]">Take Your Sound Anywhere</h1>
+                <h3 class="text-white text-xl">Top Headphone Brands</h3>
+                <button class="bg-white rounded-full px-4 py-2 mt-2 w-[150px] hover:bg-transparent hover:text-white transition duration-300 hover:scale-105 hover:border">Shop</button>
+
+
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="flex items-center justify-between m-[200px]">
+        <div class="h-[200px] bg-blue-500 w-[200px]"></div>
+        <div class="h-[200px] bg-green-500 w-[200px] rounded-full"></div>
+        <div class="border-l-[90px] border-r-[90px] border-b-[150px] border-l-transparent border-r-transparent border-b-black w-24"></div>
+        <div>
+            <div class="border-l-[90px] border-r-[90px] border-b-[150px] border-l-transparent border-r-transparent border-b-black w-24"></div>
+            <div class="h-[175px] bg-black w-[180px]"></div>
+        </div>
+    </div>      
+</body>
+</html>
